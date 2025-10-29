@@ -1,0 +1,299 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: beige;
+    color: rgb(27, 15, 15);
+    line-height: 1.45;
+    padding: 32px;
+    
+}
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+
+.brand{
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.br-name{
+    font-weight:bold;
+    color: orange;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: orange;
+    color: greenyellow;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.nav_menu{
+    display: flex;
+    gap: 15px;
+}
+
+.cta{
+    text-decoration: none;
+    color: white;
+    background-color: orange;
+    height: 50px;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.cta:hover{
+    transform: scale(1.1);
+    color: greenyellow;
+}
+.sec {
+    height: 550px;
+}
+.about{
+    height:750px; 
+}
+.explore{
+    height: 700px;
+}
+.awards{
+    height: 700px;
+}
+.contact{
+    height: 700px;
+}
+.wel-content{
+    position: relative;
+    color: green;
+    line-height: 40px;
+    font-size:30px;
+    margin-left: 50px;
+    margin-top: 100px;
+    
+}
+.wel-content h1{
+    color: lightcoral;
+}
+
+.wel-content span{
+    color: orangered;
+}
+
+.wel-content h3{
+    color: orange;
+}
+
+.dis-but{
+    height: 50px;
+    width: 250px;
+    font-size: 30px;
+    font-weight: 600;
+    border: 2px solid lightgreen;
+    border-radius: 12px;
+    background-color: lightgreen;
+    color: brown;
+    transition: 0.1s ease;
+}
+
+.dis-but:hover{
+    transform:scale(1.1);
+    box-shadow: 2px 2px 3px 3px grey;
+    cursor: pointer;
+}
+
+.image{
+    position: absolute;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+.one{
+    margin-left: 800px;
+    margin-top: -450px;
+}
+.two{
+    margin-left: 600px;
+    margin-top: -250px;
+}
+.three{
+    margin-left: 800px;
+    margin-top: -50px;
+    
+}
+
+.heading{
+    text-align: center;
+    font-size: 35px;
+    color: orange;
+    text-decoration: underline;
+}
+
+.ab-section{
+    font-size: 24px;
+}
+.ab-content{
+    background-color: grey;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.menu-header{
+    text-align: center;
+    
+}
+.menu-header h3{
+    margin-top: 5px;
+    color: rgb(239, 182, 76);
+}
+.menu-header h1{
+    margin-top: -15px;
+}
+.menu-container{
+    display: flex;
+    
+    
+    gap: 100px;
+    max-width: 1250px;
+    
+    box-sizing: border-box;
+}
+.row-1{
+    
+    display: flex;
+    gap: 35px;
+    flex-direction: column;
+}
+
+.row-2{
+    display: flex;
+    gap: 35px;
+    flex-direction: column;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.column{
+    display: flex;
+}
+
+.content{
+    width:400px;
+    margin-left: 20px;
+}
+.content p{
+    margin-top: -10px;
+}
+.icon{
+    position: absolute;
+    margin-left: 70px;
+    background-color: rgb(239, 182, 76) ;
+    border-radius: 50%;
+    padding: 4px;
+    border: 2px solid rgb(239, 182, 76);
+    
+}
+
+.awards-container{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.award-row-1{
+    display: flex;
+    gap: 10px;
+    height: 275px;
+    
+}
+
+.award-col{
+    background-color: grey;
+    border-radius: 12px;
+    padding: 40px;
+    transition: 0.1 ease;
+}
+
+.award-col:hover{
+    transform: scale(1.03);
+}
+
+.contact-form{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 40px;
+}
+
+input{
+    height: 30px;
+    width: 450px;
+    border-radius: 8px;
+    
+}
+input:hover{
+    background-color: lightgreen;
+}
+
+.feed-in{
+    margin-top: 10px;
+    height: 170px;
+}
+
+.form-back button{
+    margin-top: 10px;
+    height: 30px;
+    border-radius: 5px;
+    width: 100px;
+    background-color: lightgreen;
+    color: orange;
+    padding: 5px;
+    font-size: 15px;
+}
+.form-back button:hover{
+    color: lightgreen;
+    background-color: orange;
+    transform: scale(1.1);
+    box-shadow: 1px 2px 1px 3px grey;
+}
+
+.form-back form{
+    background-color: orange;
+    padding: 20px;
+    border-radius: 10px;
+    width: 500px;
+}
+.form-back{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: grey;
+    height: 450px;
+    width: 600px;
+    border-radius: 12px;
+    
+}
+
